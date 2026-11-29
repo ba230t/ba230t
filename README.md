@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 歴史をつなぐ橋
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.VltavaPrague_JA-JP5027997170_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[旧市街とヴルタヴァ川、プラハ、チェコ (© Lara_Uhryn/Getty Images)](https://www.bing.com/search?q=%E3%83%97%E3%83%A9%E3%83%8F+%E6%A9%8B&form=hpcapt&filters=HpDate%3a%2220261127_1500%22)
+## 海を渡る一本の橋
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/search?q=%E3%82%BD%E3%83%9E%E3%83%AD%E3%82%A4+%E3%83%8E%E3%83%AB%E3%82%A6%E3%82%A7%E3%83%BC&form=hpcapt&filters=HpDate%3a%2220261128_1500%22)
 <!-- Bing Wallpaper End -->
