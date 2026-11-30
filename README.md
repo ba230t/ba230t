@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 海を渡る一本の橋
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.SommaroyBridge_JA-JP5698715932_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[上空から見たソマロイ橋、トロムソ、ノルウェー (© Roberto Moiola/Sysaworld/Getty Images)](https://www.bing.com/search?q=%E3%82%BD%E3%83%9E%E3%83%AD%E3%82%A4+%E3%83%8E%E3%83%AB%E3%82%A6%E3%82%A7%E3%83%BC&form=hpcapt&filters=HpDate%3a%2220261128_1500%22)
+## 今も動き続ける大地
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[クイラング、トロッターニッシュ半島、スカイ島、スコットランド (© Matt Anderson Photography/Getty Images)](https://www.bing.com/search?q=%E3%82%AF%E3%82%A4%E3%83%A9%E3%83%B3%E3%82%B0+%E3%82%B9%E3%82%AB%E3%82%A4%E5%B3%B6&form=hpcapt&filters=HpDate%3a%2220261129_1500%22)
 <!-- Bing Wallpaper End -->
