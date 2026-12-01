@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 今も動き続ける大地
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.QuiraingSkye_JA-JP6082295235_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[クイラング、トロッターニッシュ半島、スカイ島、スコットランド (© Matt Anderson Photography/Getty Images)](https://www.bing.com/search?q=%E3%82%AF%E3%82%A4%E3%83%A9%E3%83%B3%E3%82%B0+%E3%82%B9%E3%82%AB%E3%82%A4%E5%B3%B6&form=hpcapt&filters=HpDate%3a%2220261129_1500%22)
+## 氷の大地に暮らす皇帝たち
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/search?q=%E3%82%B3%E3%82%A6%E3%83%86%E3%82%A4%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3&form=hpcapt&filters=HpDate%3a%2220261130_1500%22)
 <!-- Bing Wallpaper End -->
