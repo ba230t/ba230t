@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 氷の大地に暮らす皇帝たち
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.EmperorAntarctica_JA-JP6380186191_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[コウテイペンギン、クイーンモードランド、南極 (© Stefan Christmann/Nature Picture Library)](https://www.bing.com/search?q=%E3%82%B3%E3%82%A6%E3%83%86%E3%82%A4%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3&form=hpcapt&filters=HpDate%3a%2220261130_1500%22)
+## 朝日に染まるバレッタ
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.ValettaSunrise_JA-JP6687467601_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[歴史ある街バレッタ、マルタ (© RudyBalasko/Getty Images)](https://www.bing.com/search?q=%E3%83%90%E3%83%AC%E3%83%83%E3%82%BF+%E3%83%9E%E3%83%AB%E3%82%BF&form=hpcapt&filters=HpDate%3a%2220261201_1500%22)
 <!-- Bing Wallpaper End -->
