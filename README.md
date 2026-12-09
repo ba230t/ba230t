@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 夜空に舞うオーロラ
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.LaplandTree_JA-JP1536765917_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[オーロラの下に広がる雪の森、レヴィ、ラップランド地方、フィンランド (© Roberto Moiola/Getty Images)](https://www.bing.com/search?q=%E3%83%AC%E3%83%B4%E3%82%A3+%E3%83%A9%E3%83%83%E3%83%97%E3%83%A9%E3%83%B3%E3%83%89+%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9&form=hpcapt&filters=HpDate%3a%2220261207_1500%22)
+## 黄金色に輝く古代遺跡
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.TempleApollo_JA-JP1825412571_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[アポロン神殿、シデ、アンタルヤ、トルコ (© ozgurdonmaz/Getty Images)](https://www.bing.com/search?q=%E3%82%B7%E3%83%87+%E3%82%A2%E3%83%9D%E3%83%AD%E3%83%B3%E7%A5%9E%E6%AE%BF&form=hpcapt&filters=HpDate%3a%2220261208_1500%22)
 <!-- Bing Wallpaper End -->
