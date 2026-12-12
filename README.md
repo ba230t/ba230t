@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 大自然の巨人たち
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.ChoptaTrek_JA-JP4158556928_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[チョプタから望むヒマラヤの峰々のパノラマ、ウッタラーカンド州、インド (© anand purohit/Getty Images)](https://www.bing.com/search?q=%E5%9B%BD%E9%9A%9B%E5%B1%B1%E5%B2%B3%E3%83%87%E3%83%BC&form=hpcapt&filters=HpDate%3a%2220261210_1500%22)
+## クリスマスの人気者
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[ポインセチア (© egiadone/Getty Images)](https://www.bing.com/search?q=%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BB%E3%83%81%E3%82%A2&form=hpcapt&filters=HpDate%3a%2220261211_1500%22)
 <!-- Bing Wallpaper End -->
