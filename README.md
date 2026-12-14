@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 小さくてもたくましい
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.FourGait_JA-JP4928603182_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[夕暮れのアイスランドホース (© Jude Limage/Getty Images)](https://www.bing.com/search?q=%E3%82%A2%E3%82%A4%E3%82%B9%E3%83%A9%E3%83%B3%E3%83%89%E3%83%9B%E3%83%BC%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220261212_1500%22)
+## 冬の野鳥を探して
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.CarduelisFlammea_JA-JP5126709913_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[吹雪の中、ハンノキの枝にとまるベニヒワ、ニューヨーク (© Marie Read/Minden Pictures)](https://www.bing.com/search?q=%E3%83%99%E3%83%8B%E3%83%92%E3%83%AF&form=hpcapt&filters=HpDate%3a%2220261213_1500%22)
 <!-- Bing Wallpaper End -->
