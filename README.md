@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 光に包まれる黒い森
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.BlackForest_JA-JP5336373925_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[ラヴェンナ渓谷のクリスマスマーケット、シュヴァルツヴァルト、ドイツ (© Arnulf Hettrich/Getty Images)](https://www.bing.com/search?q=%E3%83%A9%E3%83%B4%E3%82%A7%E3%83%B3%E3%83%8A%E6%B8%93%E8%B0%B7+%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88&form=hpcapt&filters=HpDate%3a%2220261214_1500%22)
+## 雪山を染める朝の光
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)](https://www.bing.com/search?q=%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%A5%E3%82%AB&form=hpcapt&filters=HpDate%3a%2220261215_1500%22)
 <!-- Bing Wallpaper End -->
