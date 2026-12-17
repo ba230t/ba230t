@@ -10,6 +10,9 @@ on:
 
 jobs:
   update-readme:
+    permissions:
+      contents: write
+      pull-requests: write
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -23,13 +26,11 @@ jobs:
       - name: Run update script
         run: node src/update_readme.js
 
-      - name: Commit and push changes
-        run: |
-          git remote set-url origin https://github-actions:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}
-          git config --global user.name "${GITHUB_ACTOR}"
-          git config --global user.email "${GITHUB_ACTOR}@users.noreply.github.com"
-          if (git diff --shortstat | grep '[0-9]'); then \
-            git add .; \
-            git commit -m "Update README"; \
-            git push origin HEAD:${GITHUB_REF}; \
-          fi
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: Update README
+          title: Update README
+          body: Automated README update with Bing Wallpaper.
+          branch: chore/update-readme-bing-wallpaper
+          delete-branch: true
