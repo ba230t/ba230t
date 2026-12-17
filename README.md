@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 雪山を染める朝の光
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.Pokljuka_JA-JP0642522909_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[朝日に照らされるトウヒの森と山々、ポクリュカ、スロベニア (© 24K-Production/Alamy)](https://www.bing.com/search?q=%E3%83%9D%E3%82%AF%E3%83%AA%E3%83%A5%E3%82%AB&form=hpcapt&filters=HpDate%3a%2220261215_1500%22)
+## 絶景を楽しむ列車の旅
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.TadamiLineTrain_JA-JP0991078819_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)](https://www.bing.com/search?q=%E5%8F%AA%E8%A6%8B%E7%B7%9A+%E6%97%A5%E6%9C%AC&form=hpcapt&filters=HpDate%3a%2220261216_1500%22)
 <!-- Bing Wallpaper End -->
