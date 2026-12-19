@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 詩人を魅了した港町
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.PortoVenere_JA-JP6027701917_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[ポルトヴェーネレ、ラ・スペツィア、イタリア (© Sean Pavone/Getty Images)](https://www.bing.com/search?q=%E3%83%9D%E3%83%AB%E3%83%88%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%8D%E3%83%AC+%E3%83%A9%E3%83%BB%E3%82%B9%E3%83%9A%E3%83%84%E3%82%A3%E3%82%A2+%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2&form=hpcapt&filters=HpDate%3a%2220261217_1500%22)
+## 白と黒の冬景色
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)](https://www.bing.com/search?q=%E3%83%91%E3%83%B3%E3%83%80&form=hpcapt&filters=HpDate%3a%2220261218_1500%22)
 <!-- Bing Wallpaper End -->
