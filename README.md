@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 白と黒の冬景色
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.Ailuropoda_JA-JP6204234754_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[木に登る2頭のパンダ、四川省、中国 (© Juan Carlos Munoz/Minden)](https://www.bing.com/search?q=%E3%83%91%E3%83%B3%E3%83%80&form=hpcapt&filters=HpDate%3a%2220261218_1500%22)
+## 極夜を彩る温かな光
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.Hamnoy_JA-JP6367932792_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[ノルウェーのハムノイ上空に広がるオーロラ (© Piotr Krzeslak/Shutterstock)](https://www.bing.com/search?q=%E3%83%8F%E3%83%A0%E3%83%8E%E3%82%A4+%E3%83%8E%E3%83%AB%E3%82%A6%E3%82%A7%E3%83%BC&form=hpcapt&filters=HpDate%3a%2220261219_1500%22)
 <!-- Bing Wallpaper End -->
