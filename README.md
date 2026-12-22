@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 冬至の夕日に輝く橋
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.KunmingSolstice_JA-JP6531087765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[北京の頤和園にある昆明湖に架かる十七孔橋、中国 (© bingdian/Getty Images)](https://www.bing.com/search?q=%E5%86%AC%E8%87%B3&form=hpcapt&filters=HpDate%3a%2220261220_1500%22)
+## 灯台を彩るクリスマスの光
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.HolidayNeddick_JA-JP6725330333_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[: クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)](https://www.bing.com/search?q=%E3%83%8A%E3%83%96%E3%83%AB%E7%81%AF%E5%8F%B0+%E3%83%A1%E3%82%A4%E3%83%B3%E5%B7%9E&form=hpcapt&filters=HpDate%3a%2220261221_1500%22)
 <!-- Bing Wallpaper End -->
