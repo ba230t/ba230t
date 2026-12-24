@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 光に包まれた歴史的建物
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.EdinburghHoliday_JA-JP6913335352_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[エディンバラのレストラン「ザ・ドーム」、スコットランド (© Chris Mitchell Photography/Getty Images)](https://www.bing.com/search?q=%E3%82%B6%E3%83%BB%E3%83%89%E3%83%BC%E3%83%A0+%E3%82%A8%E3%83%87%E3%82%A3%E3%83%B3%E3%83%90%E3%83%A9+%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220261222_1500%22)
+## クリスマスを待つ夜
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)](https://www.bing.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%96&form=hpcapt&filters=HpDate%3a%2220261223_1500%22)
 <!-- Bing Wallpaper End -->
