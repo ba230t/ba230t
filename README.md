@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## クリスマスを待つ夜
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.SantaStockings_JA-JP7101901944_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[ザルツブルクのクリスマスマーケットに並ぶスノードーム、オーストリア (© George Pachantouris/Getty Images)](https://www.bing.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%A4%E3%83%96&form=hpcapt&filters=HpDate%3a%2220261223_1500%22)
+## メリークリスマス！
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.LittleReindeer_JA-JP1667260639_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[冬のトナカイ、ラップランド地方、フィンランド (© Oliver Borchert/Shutterstock)](https://www.bing.com/search?q=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220261224_1500%22)
 <!-- Bing Wallpaper End -->
