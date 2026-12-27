@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 冬の澄んだ空気を感じて
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.DerbyshireSnow_JA-JP2281790754_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[ピーク・ディストリクト国立公園、ダービーシャー州、イングランド  (© Pete Rowbottom/Getty Images)](https://www.bing.com/search?q=%E3%83%94%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%82%AF%E3%83%88%E5%9B%BD%E7%AB%8B%E5%85%AC%E5%9C%92&form=hpcapt&filters=HpDate%3a%2220261225_1500%22)
+## 巨大な氷山が生まれる場所
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.GreenlandAurora_JA-JP2581286981_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[イルリサット上空に広がるオーロラ、グリーンランド (© nevereverro/Getty Images)](https://www.bing.com/search?q=%E3%82%A4%E3%83%AB%E3%83%AA%E3%82%B5%E3%83%83%E3%83%88&form=hpcapt&filters=HpDate%3a%2220261226_1500%22)
 <!-- Bing Wallpaper End -->
