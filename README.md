@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 緑に包まれたチョコレートヒルズ
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.BoholHills_JA-JP3251130810_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[チョコレートヒルズ、ボホール島、フィリピン (© Maciej Rutkowski/Getty Images)](https://www.bing.com/search?q=%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88%E3%83%92%E3%83%AB%E3%82%BA+%E3%83%9C%E3%83%9B%E3%83%BC%E3%83%AB%E5%B3%B6+%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3&form=hpcapt&filters=HpDate%3a%2220261228_1500%22)
+## 天空にそびえる城塞
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.CastleCalascio_JA-JP4189662700_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[ロッカ・カラーショ城、アブルッツォ州、イタリア (© Robert Harding/Adobe Stock)](https://www.bing.com/search?q=%E3%83%AD%E3%83%83%E3%82%AB%E3%83%BB%E3%82%AB%E3%83%A9%E3%83%BC%E3%82%B7%E3%83%A7%E5%9F%8E+%E3%83%A9%E3%82%AF%E3%82%A4%E3%83%A9+%E3%82%A2%E3%83%96%E3%83%AB%E3%83%83%E3%83%84%E3%82%A9%E5%B7%9E&form=hpcapt&filters=HpDate%3a%2220261229_1500%22)
 <!-- Bing Wallpaper End -->
