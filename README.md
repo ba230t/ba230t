@@ -13,7 +13,7 @@
 <img alt="trophy" src="https://raw.githubusercontent.com/ba230t/ba230t/output/trophy.svg">
 
 <!-- Bing Wallpaper Start -->
-## 新年はのんびりスタート
-![Bing Wallpaper](https://www.bing.com/th?id=OHR.TreeLions_JA-JP8070279782_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
-[木の上で休むライオンたち、セレンゲティ国立公園、タンザニア (© Photoservice/Getty Images Plus)](https://www.bing.com/search?q=%E5%85%83%E6%97%A5&form=hpcapt&filters=HpDate%3a%2220261231_1500%22)
+## 湖面に映るアルプスの峰々
+![Bing Wallpaper](https://www.bing.com/th?id=OHR.BlancMassif_JA-JP4980002255_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp)
+[シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス (© Roberto Moiola/Getty Images)](https://www.bing.com/search?q=%E3%83%A2%E3%83%B3%E3%83%96%E3%83%A9%E3%83%B3%E5%B1%B1%E7%BE%A4+%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220270101_1500%22)
 <!-- Bing Wallpaper End -->
